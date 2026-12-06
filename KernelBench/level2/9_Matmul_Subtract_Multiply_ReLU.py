@@ -21,11 +21,11 @@ class Model(nn.Module):
 batch_size = 1024
 in_features = 8192
 out_features = 8192
-subtract_value = 2.0
+subtract_value = 0.1
 multiply_value = 1.5
 
 def get_inputs():
-    return [torch.rand(batch_size, in_features)]
+    return [torch.randn(batch_size, in_features)]
 
 def get_init_inputs():
     return [in_features, out_features, subtract_value, multiply_value]
